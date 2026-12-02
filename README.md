@@ -159,13 +159,8 @@ The server stops at startup with a clear message if `DATABASE_URL` or `JWT_SECRE
 ## Deployment
 
 - **Backend:** Vercel (`src/vercel.ts` is the serverless entry; `vercel.json` routes every path to it).
-- **Database:** hosted PostgreSQL (NeonDB / Supabase / Aiven).
+- **Database:** hosted PostgreSQL (NeonDB).
 
-Steps:
-1. Create the hosted database and copy its connection string.
-2. In the Vercel project, add the environment variables `DATABASE_URL`, `JWT_SECRET`, `JWT_EXPIRES_IN` (and optionally `PORT`) for **Production**.
-3. From the project folder run `npm run build`, then `vercel --prod`.
-4. Open `https://YOUR-APP.vercel.app/`. It should return `{"success":true,"message":"EventHive API is running","data":null}`.
 
 ---
 
