@@ -6,7 +6,7 @@ Built for **Assignment 2**.
 | | |
 |---|---|
 | **Live URL** | https://eventhive-api-lemon.vercel.app/ |
-| **GitHub** | https://github.com/YOUR-USERNAME/eventhive-api |
+| **GitHub** | https://github.com/Samia5038/Assignment-2_Samia_Mahbub/tree/main |
 | **Postman collection** | [`EventHive.postman_collection`](postman/EventHive.postman_collection.json) |
 | **Hosting** | Backend: Vercel · Database: PostgreSQL on NeonDB |
 
