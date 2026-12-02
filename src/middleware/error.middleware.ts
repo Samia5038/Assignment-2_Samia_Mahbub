@@ -6,7 +6,6 @@ export function notFoundHandler(req: Request, _res: Response, next: NextFunction
   next(new AppError(404, `Route ${req.method} ${req.originalUrl} not found`));
 }
 
-// Express knows this is the error handler because it has 4 parameters
 export function errorHandler(err: any, _req: Request, res: Response, _next: NextFunction) {
   if (err instanceof AppError) {
     res.status(err.statusCode).json({
