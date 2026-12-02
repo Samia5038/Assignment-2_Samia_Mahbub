@@ -23,7 +23,6 @@ Built for **Assignment 2**.
 8. [Authentication](#authentication)
 9. [API documentation](#api-documentation)
 10. [Response format & status codes](#response-format--status-codes)
-11. [Testing with Postman](#testing-with-postman)
 
 
 ---
