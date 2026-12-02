@@ -92,7 +92,7 @@
 		"bearer": [
 			{
 				"key": "token",
-				"value": "{{token}}",
+				"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6Im9yZ2FuaXplciIsImlhdCI6MTc5NjE5ODY5MSwiZXhwIjoxNzk2ODAzNDkxfQ.jgN-e8_KUesNPaiNBo_LhAMMYQrJgjNK6l9U9Dvvm0I",
 				"type": "string"
 			}
 		]
