@@ -3,7 +3,7 @@
 Event & ticket booking backend with seat-count inventory and role-based access (`attendee` / `organizer`).
 
 
-- **GitHub:** https://github.com/YOUR-USERNAME/eventhive-api
+- **GitHub:** [https://eventhive-api-lemon.vercel.app/](https://eventhive-api-lemon.vercel.app/)
 
 ## Tech stack
 Node.js 22 · TypeScript (strict) · Express 5 · PostgreSQL (`pg` Pool, raw parameterized SQL, no ORM) · bcrypt (10 rounds) · jsonwebtoken · Zod
