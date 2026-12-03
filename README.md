@@ -2,8 +2,7 @@
 
 Event & ticket booking backend with seat-count inventory and role-based access (`attendee` / `organizer`).
 
-- **Live URL:** https://YOUR-APP.onrender.com
-- **Interview video:** https://YOUR-VIDEO-LINK
+
 - **GitHub:** https://github.com/YOUR-USERNAME/eventhive-api
 
 ## Tech stack
